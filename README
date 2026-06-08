@@ -1,0 +1,67 @@
+# Terraform Modules Project
+
+## Description
+This project uses Terraform modules to create AWS infrastructure.
+
+## Resources Created
+- VPC
+- Public Subnet
+- Security Group
+- EC2 Instance
+- S3 Bucket
+
+## Project Structure
+
+terraform-project/
+├── main.tf
+├── variables.tf
+├── outputs.tf
+├── provider.tf
+├── terraform.tfvars
+└── module/
+    ├── vpc/
+    ├── ec2/
+    └── s3/
+
+## Commands
+
+Initialize Terraform
+
+terraform init
+
+Validate Configuration
+
+terraform validate
+
+Create Execution Plan
+
+terraform plan
+
+Create Resources
+
+terraform apply
+
+Destroy Resources
+
+terraform destroy
+
+## Modules
+
+VPC Module
+- Creates VPC and networking resources.
+
+EC2 Module
+- Creates EC2 instance.
+
+S3 Module
+- Creates S3 bucket.
+
+## Outputs
+
+- VPC ID
+- Instance ID
+- Bucket Name
+
+## Author
+
+Ameen Mamu
